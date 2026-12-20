@@ -1,0 +1,19 @@
+site_name: Core as a Product - ענן טקטי
+site_description: Docs-as-Code Blueprint עבור תשתיות OpenShift ו-GitOps בענן טקטי
+theme:
+  name: material
+  language: he
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+nav:
+  - ראשי: README.md
+  - 1. ניהול גרסאות ומחזור חיים: docs/01-lifecycle/README.md
+  - 2. אבטחה, PKI והנגשת שירותים: docs/02-security-pki/README.md
+  - 3. GitOps ואוטומציה (AAP): docs/03-gitops-aap/README.md
+  - 4. ניטור, לוגים ו-Observability: docs/04-observability/README.md
+  - 5. תבניות עבודה ו-Self-Service: docs/05-self-service/README.md
+  - צ'ק-ליסט Well-Architected: well-architected-checklist/README.md
+  - החלטות ארכיטקטורה (ADR): adr/000-template.md
+  - שאלון דיסקברי: discovery/README.md

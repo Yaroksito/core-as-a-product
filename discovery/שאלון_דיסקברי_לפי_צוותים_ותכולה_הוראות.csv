@@ -1,0 +1,26 @@
+מבנה השאלון
+• כל צוות עונה רק על הגיליון שלו.
+"• השאלות מחולקות לפי נושאים: כללי, מה ואיפה פרוס, נושאים ייעודיים לצוות, התקנה ו-CI/CD, הזדהות והרשאות, שרידות ו-DR, תפעול וניטור, תהליכים ותיעוד, קונבנציות שמות, פערים ושאלות פתוחות."
+"• בכל נושא מופיעות תכולות הצוות. חסרה תכולה? עדכנו אותנו ונוסיף אותה לרשימה, במקום להוסיף אותה בכל נושא בנפרד."
+"• כל שאלה מסווגת בעמודת ""סוג"":"
+      רוחבי (כחול) – שאלה שמופיעה לכל הצוותים.
+      צוותי (כתום) – שאלה שמופיעה רק לצוות שלכם. יש שאלות או נושאים שרלוונטיים לצוות ולא מופיעים? תציפו אותם.
+
+איך ממלאים
+"• בחלק מהשאלות יש רשימה נפתחת עם אפשרויות לבחירה, ובחלק התשובה חופשית."
+"• ליד כל רשת יש עמודת הערות. חשוב מאוד לכתוב בה כל מה שלא נענה בגרסה או ב""כן""/""לא"": הקשר, חריגים, בעיות ותוכניות באופק."
+      ההערות הן הבסיס לפגישות שאחרי המילוי.
+"• ממלאים רק תאים צהובים. לא מוחקים, מוסיפים או מזיזים שורות ועמודות."
+"• חסרה תכולה או שאלה? כותבים ב""הערות הצוות""."
+"• ממלאים רק תאים צהובים. לא מוחקים, מוסיפים או מזיזים שורות ועמודות. חסרה תכולה או שאלה? כותבים ב""הערות הצוות""."
+לשונית,מדור,אחראי,תכולות
+INFRA,E2C,רותם מזרחי,"VMware (vSphere), אחסון חיצוני (NetApp / VSAN), עדכוני לינוקס (YUM / Satellite), עדכוני Windows (WSUS), גיבוי תשתית (Commvault)"
+Core-ocp,E2C,איתי דוידי,"OpenShift, OpenShift Virtualization, MetalLB, NMState, Trident, ODF, Kasten, OADP, GPU Operator, NFD, OpenShift Logging"
+Ecosystem,E2C,יובל דקל,"Quay, Harbor, AAP, Argo CD, ACM, Ingress, Cluster Observability Operator / Monitoring / Thanos, External Secrets Operator"
+Delivery Edge,E2C,דניאל,"קלאסטר קצה (OCP Edge), Registry בקצה (Harbor על helper), אחסון מקומי (LVM), ניטור ולוגים בקצה (Netobserv / Loki), Kyverno"
+Services Edge,E2C,עמית,"SSO בקצה (RHBK), מסדי נתונים ותורים בקצה (CNPG, MongoDB, Valkey, RabbitMQ), Harbor, Argo CD ו-ESO דרך Helm, ניטור (Alerton, Vector, BlackBox)"
+"מא""ה",Platform,עומר תשובה,"AD ו-GPO, DNS, SSO (RHSSO / RHBK), RHIDM, ניהול משתמשים (IDM - משו""ב), Exchange, SCOM, SCCM, PKI ורשויות אישורים"
+DBaaS,Platform,טרם נקבע,"PostgreSQL, MSSQL, MongoDB, Kafka, Redis"
+AI & DI,Platform,עלאי בורבין,"Vault, Git (GitLab / Gitea), מאגרי חבילות ו-Artifacts, שירותי AI (OpenShift AI וכו')"
+Observability,Operations,אורי רז,"מטריקות ודשבורדים (Prometheus, Grafana), לוגים (Loki)"
+SNOW ופורטל,Operations,דניאל זערור,"ServiceNow (ITSM), פורטל Self-Service"
